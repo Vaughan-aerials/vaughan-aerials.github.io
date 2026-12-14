@@ -33,7 +33,7 @@ function loadmap() {
       zIndex: 1000 // So basemap doesn't overlap with Imagery 
     };
 
-    const wmsUrl = 'https://ww3.yorkmaps.ca/arcgis/services/WMS/YorkRegion_OrthoImages_WMS/mapserver/wmsserver';
+    const wmsUrl = 'https://ags2.yorkmaps.ca/arcgis/services/WMS/YorkRegion_OrthoImages_WMS/mapserver/wmsserver';
 
     // 4. Map each dropdown option using spread operator (...)
     // Years
@@ -51,14 +51,14 @@ function loadmap() {
         zIndex: 1000
     }),
 
-      '1970': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '1' }),
-      '1978': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '5' }),
-      '1988': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '9' }),
-      '1995': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '13' }),
-      '1999': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '17' }),
-      '2005': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '25' }),
-      '2012': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '37' }),
-      '2025': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '89' })
+      '1970': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: 'Image51572' }),
+      '1978': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: 'Image19952' }),
+      '1988': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: 'Image18993' }),
+      '1995': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: 'Image12866' }),
+      '1999': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '_999_Images1289' }),
+      '2005': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: '_005_Images40582' }),
+      '2012': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: 'Image34061' }),
+      '2025': L.tileLayer.wms(wmsUrl, { ...wmsoptions, layers: 'Image' })
     };
 
     // 5. Display initial layer on load
