@@ -175,19 +175,20 @@
       <p class="subtitle">Interactive, Leaflet-based viewer for historical aerial imagery of the City of Vaughan, Ontario.</p>
       <div class="badge-container">
         <span class="badge">Leaflet.js</span>
-        <span class="badge">York Region WMS</span>
+        <span class="badge">York Region AGS2 WMS</span>
         <span class="badge">Open Source</span>
         <span class="badge">Community Project</span>
       </div>
     </header>
 
-    <p>This site lets people explore aerial photographs dating back to 1954 using York Region WMS layers. It was built by a single developer to provide a lightweight, easy-to-use alternative to the official York Region map viewer.</p>
+    <p>This site lets people explore historical imagery from 1860 and aerial photographs from 1954 onward using York Region map services. It provides a lightweight, easy-to-use alternative to the official York Region map viewer.</p>
 
     <section>
       <h2>Key Features</h2>
       <ul>
-        <li><strong>Historical Coverage:</strong> View aerial imagery of Vaughan (1954 &rarr; present) using York Region WMS layers.</li>
-        <li><strong>Year Selection:</strong> Year selector button (default year: 2025) with a dropdown menu to pick a year.</li>
+        <li><strong>Historical Coverage:</strong> View the 1860 county map and Vaughan aerial imagery from 1954, 1970, 1978, 1988, 1995, 1999, 2005, 2012, and 2025.</li>
+        <li><strong>Year Selection:</strong> Choose a year from the dropdown; 2025 is selected by default.</li>
+        <li><strong>AGS2 Imagery:</strong> Years 1970 through 2025 use the York Region AGS2 WMS service.</li>
         <li><strong>Interactive Controls:</strong> Standard map navigation (pan, zoom) powered by Leaflet.</li>
         <li><strong>Optimized Performance:</strong> Lightweight HTML, CSS, and JavaScript implementation for better mobile stability.</li>
       </ul>
@@ -196,8 +197,10 @@
     <section>
       <h2>How It Works</h2>
       <ul>
-        <li>The site uses <strong>Leaflet</strong> to display a base map and overlay York Region WMS layers for aerial imagery.</li>
-        <li>A button shows the current year (default: <code>2025</code>). Click it to open a dropdown, choose a year, and the selected aerial layer will load.</li>
+        <li>The site uses <strong>Leaflet</strong> to display an OpenStreetMap base map and York Region imagery layers.</li>
+        <li>Years 1970 through 2025 use the York Region AGS2 WMS service at <code>ags2.yorkmaps.ca</code>.</li>
+        <li>The 1860 county map and 1954 aerial imagery use York Region ArcGIS REST map services.</li>
+        <li>The year dropdown is initialized to <code>2025</code>. Choose another year to replace the active imagery layer.</li>
         <li>Navigation and controls behave like typical web mapping applications (drag to pan, scroll or buttons to zoom).</li>
       </ul>
     </section>
@@ -213,12 +216,12 @@
 
     <section>
       <h2>Data & Attribution</h2>
-      <p>The aerial imagery layers are provided via <strong>York Region WMS services</strong>. This project uses those WMS layers to display imagery but is not maintained by York Region.</p>
+      <p>The imagery is provided by York Region through <strong>AGS2 WMS and ArcGIS REST map services</strong>. This project uses those services but is not maintained or operated by York Region. The base map is provided by OpenStreetMap.</p>
     </section>
 
     <div class="callout">
       <div class="callout-title">Not Affiliated</div>
-      <p>This project is <strong>NOT</strong> affiliated with York Region or any government organization. It is a single-developer, community-focused viewer provided "as-is" to make Vaughan's historical aerials more accessible to the public.</p>
+      <p>This project is <strong>NOT</strong> affiliated with York Region or any government organization. It is a community-focused viewer provided "as-is" to make Vaughan's historical imagery more accessible to the public.</p>
     </div>
 
     <section>
@@ -226,7 +229,8 @@
       <ul>
         <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
         <li><strong>Mapping Engine:</strong> Leaflet.js</li>
-        <li><strong>Data Source:</strong> York Region WMS layers</li>
+        <li><strong>Data Sources:</strong> York Region AGS2 WMS and ArcGIS REST map services</li>
+        <li><strong>Base Map:</strong> OpenStreetMap</li>
       </ul>
     </section>
 
@@ -240,7 +244,12 @@
 
     <section>
       <h2>Contributing</h2>
-      <p>This is a small project maintained by one developer. If you'd like to contribute (fixes, improvements, accessibility tweaks), feel free to open an issue or a pull request on GitHub.</p>
+      <p>This is a small community project. If you'd like to contribute (fixes, improvements, accessibility tweaks), feel free to open an issue or a pull request on GitHub.</p>
+    </section>
+
+    <section>
+      <h2>Credits</h2>
+      <p>Special thanks to <a href="https://github.com/bryan7ran" target="_blank" rel="noopener">bryan7ran</a> for <a href="https://github.com/Vaughan-aerials/vaughan-aerials.github.io/pull/1" target="_blank" rel="noopener">pull request #1</a>, which updated the York Region WMS endpoint from <code>ww3.yorkmaps.ca</code> to <code>ags2.yorkmaps.ca</code> and restored the aerial imagery layers.</p>
     </section>
 
     <section>
