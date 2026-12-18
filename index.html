@@ -1,29 +1,51 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Vaughan Aerial photos</title>
+    <meta name="google-site-verification" content="7KCVvvt7R-rO2S887zTDDz77_Ky0A2LbRbXxMguw17o" />
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-76G8J1PSCC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-76G8J1PSCC');
+</script>
+    <title>Vaughan Aerial Photos</title>
+    <meta name="description" content="Journey through time with Vaughan's historical map and aerial archive. Compare the original 1860 county map with aerial imagery from 1954 to 2025. Data provided by York Region Maps">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   
 
   </head>
   <body>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-     <script src="script.js" crossorigins=""></script>
+    <script src="https://cdn.jsdelivr.net/gh/digidem/leaflet-side-by-side@gh-pages/leaflet-side-by-side.min.js"></script>
+    <script src="https://unpkg.com/esri-leaflet@3.0.12/dist/esri-leaflet.js"></script>
+     <script src="script.js" crossorigin=""></script>
     <div id="map"></div>
     <div class="yearselect">
       <label for="year-select"></label>
-      <select id="year-select">
+      <select id="left-year-select">
+        <option value="1860">1860</option>
         <option value="1954">1954</option>
         <option value="1970">1970</option>
         <option value="1978">1978</option>
         <option value="1988">1988</option>
         <option value="1995">1995</option>
         <option value="1999">1999</option>
+       <option value="2005">2005</option>
+       <option value="2012">2012</option>
+        <option value="2025" selected>2025</option> 
       </select>
     </div>
   <footer>
-    <p>Map data © York Region | Special thanks to York Region Maps for open WMS data access.</p>
+    <a href="about/index.html">
+      <button>About</button>
+    </a>
+    <p>Map data © York Region | Special thanks to York Region Maps for open map data. ( Do not use site with mobile data) <br>Copyright © 2026 Vaughan Aerials. All rights reserved</p>
   </footer>
   </body>
 
