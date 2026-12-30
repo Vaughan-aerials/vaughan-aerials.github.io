@@ -56,7 +56,7 @@ This project is NOT affiliated with York Region or any government organization. 
 - Special thanks to [bryan7ran](https://github.com/bryan7ran) for [pull request #1](https://github.com/Vaughan-aerials/vaughan-aerials.github.io/pull/1), which updated the York Region WMS endpoint from `ww3.yorkmaps.ca` to `ags2.yorkmaps.ca` and restored the aerial imagery layers.
 
 ## License
-Copyright © 2026 Vaughan Aerials. All rights reserved
+Open Source 2026 Vaughan Aerials. All rights reserved
 ## Contact
 
 - Repo: https://github.com/Vaughan-aerials/vaughan-aerials.github.io
