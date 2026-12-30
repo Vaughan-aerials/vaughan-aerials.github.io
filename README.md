@@ -62,5 +62,5 @@ Open Source 2026 Vaughan Aerials. All rights reserved
 - Repo: https://github.com/Vaughan-aerials/vaughan-aerials.github.io
 
 ---
-Copyright © 2026 Vaughan Aerials. All rights reserved
+Open Source  2026 Vaughan Aerials. All rights reserved
  
